@@ -58,3 +58,30 @@ checkItem := { Book, Chapter, Verse[], isChecked }
 
 HolyLibrary := <Book, <Chapter, <Verse, Content>>>
 ```
+
+```json
+{
+  Plan: {
+     Date: {
+        checkItem: [
+          isChecked,
+          Book,
+          Chapter,
+          Verses: [], // numbers
+        ]
+     } // as toRead
+     // ...
+  },
+
+  HolyLibrary: {
+    Book: {
+       Chapter: {
+          Verse: "Content", 
+          // ...
+       }, 
+       // ...
+    }, 
+    // ...
+  }
+}
+```
