@@ -71,9 +71,9 @@ HolyLibrary := <Book, <Chapter, <Verse, Content>>>
              Verses: [1,2,3,4,5]
           }
         ]
-     } // as toRead
+     }, // as toRead
      // ...
-  },
+  }
 }
 ```
 
