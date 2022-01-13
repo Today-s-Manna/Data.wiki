@@ -45,6 +45,9 @@ toRead {
 
 # TO-BE
 
+key : value
+개념 := definition
+
 ```txt
 Plan: {
   Date: toRead,
@@ -53,11 +56,11 @@ Plan: {
   ...
 }
 
-toRead: checkItem[]
+toRead := checkItem[]
 
-checkItem : { Book, Chapter, Verse[], isChecked }
+checkItem := { Book, Chapter, Verse[], isChecked }
 
-HolyLibrary: {
+HolyLibrary:= {
   Book: {
     Chapter: {
        Verse: "Content"
