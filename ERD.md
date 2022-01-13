@@ -45,20 +45,16 @@ toRead {
 
 # TO-BE
 
-```txt
-<key, value>
-개념 := definition
+- <key, value>
+- 개념 := definition
 
-Plan: {
-  <Date, toRead>
-  <Date, toRead>,
-  <Date, toRead>,
-  ...
-}
+```txt
+
+Plan := <Date, toRead>[]
 
 toRead := checkItem[]
 
 checkItem := { Book, Chapter, Verse[], isChecked }
 
-HolyLibrary:= <Book, <Chapter, <Verser,Content>>>
+HolyLibrary := <Book, <Chapter, <Verse, Content>>>
 ```
