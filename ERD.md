@@ -243,3 +243,36 @@ HolyLibrary := <Book, <Chapter, <Verse, Content>>>
     }
 }
 ```
+
+```kotlin
+// To parse the JSON, install kotlin's serialization plugin and do:
+//
+// val json    = Json(JsonConfiguration.Stable)
+// val welcome = json.parse(Welcome.serializer(), jsonString)
+
+package quicktype
+
+import kotlinx.serialization.*
+import kotlinx.serialization.json.*
+import kotlinx.serialization.descriptors.*
+import kotlinx.serialization.encoding.*
+
+@Serializable
+data class Welcome (
+    val plan: Map<String, List<CheckItem>>
+)
+
+@Serializable
+data class CheckItem (
+    val isChecked: Boolean,
+    val book: String,
+    val chapter: Long,
+    val verses: List<Verse>
+)
+
+@Serializable
+data class Verse (
+    val verse: Long,
+    val content: String
+)
+```
