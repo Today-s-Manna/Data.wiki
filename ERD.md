@@ -49,9 +49,9 @@ Plan: {
   ...
 }
 
-toRead: checkItem[]
+toRead: sentence[]
 
-checkItem : { Book, Chapter, Verse }
+sentence : { Book, Chapter, Verse }
 
 HolyLibrary: {
   Book: {
