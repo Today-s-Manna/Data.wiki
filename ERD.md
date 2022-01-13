@@ -45,14 +45,14 @@ toRead {
 
 # TO-BE
 
-key : value
+```txt
+<key, value>
 개념 := definition
 
-```txt
 Plan: {
-  Date: toRead,
-  Date: toRead,
-  Date: toRead,
+  <Date, toRead>
+  <Date, toRead>,
+  <Date, toRead>,
   ...
 }
 
