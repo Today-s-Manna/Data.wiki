@@ -258,7 +258,7 @@ import kotlinx.serialization.descriptors.*
 import kotlinx.serialization.encoding.*
 
 @Serializable
-data class Welcome (
+data class Plan (
     val plan: Map<String, List<CheckItem>>
 )
 
