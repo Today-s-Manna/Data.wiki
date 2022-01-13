@@ -60,11 +60,5 @@ toRead := checkItem[]
 
 checkItem := { Book, Chapter, Verse[], isChecked }
 
-HolyLibrary:= {
-  Book: {
-    Chapter: {
-       Verse: "Content"
-    }
-  }
-}
+HolyLibrary:= <Book, <Chapter, <Verser,Content>>>
 ```
