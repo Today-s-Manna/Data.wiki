@@ -62,7 +62,7 @@ HolyLibrary := <Book, <Chapter, <Verse, Content>>>
 ```js
 {
   Plan: {
-     Date: {
+    "1월1일": {
         checkItems: [
           {
              isChecked: true,
@@ -80,9 +80,9 @@ HolyLibrary := <Book, <Chapter, <Verse, Content>>>
 ```js
 {
   HolyLibrary: {
-    Book: {
-       Chapter: {
-          Verse: "Content", 
+   "마태복음": {
+       1: {
+          1: "Content", 
           // ...
        }, 
        // ...
