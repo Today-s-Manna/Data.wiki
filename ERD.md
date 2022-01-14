@@ -56,7 +56,7 @@ toRead := checkItem[]
 
 checkItem := { Book, Chapter, Verse[], isChecked }
 
-HolyLibrary := <Book, <Chapter, <Verse, Content>>>
+HolyDictionary := <Book, <Chapter, <Verse, Content>>>
 ```
 
 ```js
@@ -79,7 +79,7 @@ HolyLibrary := <Book, <Chapter, <Verse, Content>>>
 
 ```js
 {
-  HolyLibrary: {
+  HolyDictionary: {
    "마태복음": {
        1: {
           1: "Content", 
