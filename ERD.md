@@ -62,16 +62,15 @@ HolyDictionary := <Book, <Chapter, <Verse, Content>>>
 ```js
 {
   Plan: {
-    "1월1일": {
-        checkItems: [
+    "1월1일": [
           {
              isChecked: true,
              Book: "마태복음",
              Chapter: 1,
              Verses: [1,2,3,4,5]
-          }
+          },
+          // ...
         ]
-     }, // as toRead
      // ...
   }
 }
