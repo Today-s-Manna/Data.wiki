@@ -50,7 +50,7 @@ toRead {
 
 ```txt
 
-Plan := <Date, toRead>[]
+Plan := <Date, toRead>
 
 toRead := checkItem[]
 
